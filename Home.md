@@ -2,15 +2,15 @@
 
 ### Cadastros
 
-[Cadastros de alunos](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
+[Cadastro de aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
 
-[Cadastros de turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-turmas)
+[Cadastro de turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-turmas)
 
-[Cadastros de disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina)
+[Cadastro de disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina)
 
-[Cadastros de professores](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-professores)
+[Cadastro de professores](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-professores)
 
-[Cadastros de responsável acadêmico](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-responsavel-academico)
+[Cadastro de responsável acadêmico](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-responsavel-academico)
 
 ### Funcionários 
 
