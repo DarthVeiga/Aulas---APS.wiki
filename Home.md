@@ -1,6 +1,5 @@
 ## Sistema Acadêmico
 
 ### Cadastro
-Turmas {https://github.com/DarthVeiga/Aulas---APS/wiki/Turmas}
 
-### Funcionários
+[Cadastro de Turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-turmas)
