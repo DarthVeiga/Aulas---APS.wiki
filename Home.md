@@ -1,16 +1,16 @@
 ## Sistema Acadêmico
 
-### Cadastro
+### Cadastros
 
-[Cadastro de alunos](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
+[Cadastros de alunos](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
 
-[Cadastro de turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-turmas)
+[Cadastros de turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-turmas)
 
-[Cadastro de disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina)
+[Cadastros de disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina)
 
-[Cadastro de professores](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-professores)
+[Cadastros de professores](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-professores)
 
-[Cadastro de responsável acadêmico](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-responsavel-academico)
+[Cadastros de responsável acadêmico](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-responsavel-academico)
 
 ### Funcionários 
 
