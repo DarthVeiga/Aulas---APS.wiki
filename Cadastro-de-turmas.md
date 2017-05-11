@@ -19,7 +19,7 @@ Cadastrar as turmas no sistema
 8. Sistema exibe mensagem "Informação salva com sucesso"
 
 ### FLUXO ALTERNATIVO
-### Alternativa ao passo 7
+#### Alternativa ao passo 7
 1. Usuário não preenche nome da turma
 2. Sistema valida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
