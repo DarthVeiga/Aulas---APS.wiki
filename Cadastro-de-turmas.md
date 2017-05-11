@@ -6,6 +6,7 @@ Cadastrar as turmas no sistema
 
 ### PRÉ-CONDIÇÕES
 1.Ter executado o CDU [Cadastro disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina) 
+
 2.Ter executado o CDU [Cadastro aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
 
 ### FLUXO PRINCIPAL
