@@ -17,8 +17,7 @@ Cadastrar do aluno no sistema
 ### FLUXO ALTERNATIVOS
 #### Alternativa ao passo 7
 1. Usuário não preenche nome do aluno;
-2. Sistema valida RN1;
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres".
+2. Sistema valida RN1.
 
 ### ESTRUTURA DE DADOS
 #### ALUNO
