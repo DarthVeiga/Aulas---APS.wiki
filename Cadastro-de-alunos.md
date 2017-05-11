@@ -26,6 +26,7 @@ Cadastrar do aluno no sistema
 3. TELEFONE;
 4. CARTEIRA DE IDENTIDADE;
 5. CPF.
+6. ALUNO ID
 
 ### REGRAS DE NEGÓCIO
 1. {Regra 1}
