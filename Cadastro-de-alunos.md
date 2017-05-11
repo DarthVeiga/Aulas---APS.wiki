@@ -1,47 +1,32 @@
-### NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Cadastrar o aluno no sistema
 
 ### ATORES
-1.{Ator 1}
-2.{Ator 2}
-
-### PRÉ-CONDIÇÕES
-1.{Pré-condição}
-2.{Pré-condição}
+1. Secretária
 
 ### FLUXO PRINCIPAL
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
+1. Usuário acessa o link "Cadastro de alunos";
+2. Sistema mostra consulta de alunos já cadastrados;
+3. Usuário clica no botão "Cadastrar";
+4. Sistema abre a tela de cadastro (conforme protótipo anexo);
+5. Usuário preenche as informações;
+6. Usuário clica no botão "Salvar";
+7. Sistema validar as regras de negócio (RN1, RN2);
+8. Sistema exibe mensagem "Informação salva com sucesso".
 
 ### FLUXO ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
-
-**Alternativa ao passo 2 - {Passo 2}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
+#### Alternativa ao passo 7
+1. Usuário não preenche nome do aluno
+2. Sistema valida RN1
+3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1.{Campo 1}
-2.{Campo 2}
-3.{Campo 3}
+#### ALUNO
+1. NOME
+2. ENDEREÇO 
+3. TELEFONE
+4. CARTEIRA DE IDENTIDADE 
+5. CPF
 
 ### REGRAS DE NEGÓCIO
 1.{Regra 1}
