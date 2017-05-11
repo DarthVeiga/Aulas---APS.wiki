@@ -1,35 +1,27 @@
-### NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Cadastrar as turmas no sistema
 
 ### ATORES
-1.{Ator 1}
-2.{Ator 2}
+1.Secretária 
 
 ### PRÉ-CONDIÇÕES
-1.{Pré-condição}
-2.{Pré-condição}
+1.Ter executado o CDU [Cadastro disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina) 
+2.Ter executado o CDU [Cadastro aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
 
 ### FLUXO PRINCIPAL
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
+1.Usuário acessa o link "Cadastro de turmas"
+2.Sistema mostra consulta de turmas já cadastradas (Nome, Curso, Ano, Disciplina)
+3.Usuário clica no botão "Cadastrar"
+4.Sistema abre a tela de cadastro (conforme protótipo anexo)
+5.Usuário preenche as informações
+6.Usuário clica no botão "Salvar"
+7.Sistema validar as regras de negócio (RN1, RN2)
+8.Sistema exibe mensagem "Informação salva com sucesso"
 
-### FLUXO ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
-
-**Alternativa ao passo 2 - {Passo 2}**
-1.{Passo 1}
-2.{Passo 2}
-3.{Passo 3}
-4.{Passo 4}
+### FLUXO ALTERNATIVO
+1.Usuário não preenche nome da turma
+2.Sistema valida RN1
+3.Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
 **Alternativa ao passo 3 - {Passo 3}**
 1.{Passo 1}
@@ -38,12 +30,14 @@
 4.{Passo 4}
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1.{Campo 1}
-2.{Campo 2}
-3.{Campo 3}
+
+TURMA
+1.NOME DO ALUNO
+2.ANO ESCOLAR
+3.SALA
+4.DISCIPLINA
+5.CURSO
 
 ### REGRAS DE NEGÓCIO
-1.{Regra 1}
-2.{Regra 2}
-3.{Regra 3}
+1.RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado)
+2.RN2 -
