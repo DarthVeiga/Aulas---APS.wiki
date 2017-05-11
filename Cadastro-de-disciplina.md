@@ -5,12 +5,12 @@ Cadastrar disciplina no sistema
 1. Secretária 
 
 ### PRÉ-CONDIÇÕES
-1. Ter executado o CDU [Cadastro aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina) 
-2. Ter executado o CDU [Cadastro professor](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
+1. Ter executado o CDU [Cadastro aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos) 
+2. Ter executado o CDU [Cadastro professor](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-professores)
 
-### FLUXO PRINCIPAL [juibadsdabyidbyids](https://github.com/prof-ivan-bosnic/work_bsi_aps_2017/wiki/Cadastrar-Turma)
-1. Usuário acessa o link "Cadastro de turmas";
-2. Sistema mostra consulta de turmas já cadastradas (Nome, Curso, Ano, Disciplina);
+### FLUXO PRINCIPAL 
+1. Usuário acessa o link "Cadastro de disciplina";
+2. Sistema mostra consulta de disciplinas já cadastradas (alunos, professores);
 3. Usuário clica no botão "Cadastrar";
 4. Sistema abre a tela de cadastro (conforme protótipo anexo);
 5. Usuário preenche as informações;
@@ -22,18 +22,15 @@ Cadastrar disciplina no sistema
 #### Alternativa ao passo 7
 1. Usuário não preenche nome da turma;
 2. Sistema valida RN1;
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres".
+3. Sistema exibe mensagem "Nome da disciplina deve ter 5 caracteres".
 
 ### ESTRUTURA DE DADOS
 
-#### TURMA
+#### DISCIPLINA
 
 1. NOME DO ALUNO;
-2. ANO ESCOLAR;
+2. NOME DO PROFESSOR;
 3. SALA;
-4. DISCIPLINA;
-5. CURSO.
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado);
-2. RN2 -
+1. 
