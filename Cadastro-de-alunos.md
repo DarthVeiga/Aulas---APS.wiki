@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-Cadastrar o aluno no sistema
+Cadastrar do aluno no sistema
 
 ### ATORES
 1. Secretária
@@ -16,19 +16,19 @@ Cadastrar o aluno no sistema
 
 ### FLUXO ALTERNATIVOS
 #### Alternativa ao passo 7
-1. Usuário não preenche nome do aluno
-2. Sistema valida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
+1. Usuário não preenche nome do aluno;
+2. Sistema valida RN1;
+3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres".
 
 ### ESTRUTURA DE DADOS
 #### ALUNO
-1. NOME
-2. ENDEREÇO 
-3. TELEFONE
-4. CARTEIRA DE IDENTIDADE 
-5. CPF
+1. NOME;
+2. ENDEREÇO;
+3. TELEFONE;
+4. CARTEIRA DE IDENTIDADE;
+5. CPF.
 
 ### REGRAS DE NEGÓCIO
-1.{Regra 1}
-2.{Regra 2}
-3.{Regra 3}
+1. {Regra 1}
+2. {Regra 2}
+3. {Regra 3}
