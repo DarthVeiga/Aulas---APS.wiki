@@ -11,24 +11,21 @@ Cadastrar do aluno no sistema
 4. Sistema abre a tela de cadastro (conforme protótipo anexo);
 5. Usuário preenche as informações;
 6. Usuário clica no botão "Salvar";
-7. Sistema validar as regras de negócio (RN1, RN2);
+7. Sistema validar as regras de negócio (RN1);
 8. Sistema exibe mensagem "Informação salva com sucesso".
 
 ### FLUXO ALTERNATIVOS
 #### Alternativa ao passo 7
-1. Usuário não preenche nome do aluno;
-2. Sistema valida RN1.
+1. Usuário não preenche nome do aluno e CPF;
+2. Sistema valida RN1;
+3. Sistema exibe mensagem "Nome do aluno e CPF não estão preenchidos"
 
 ### ESTRUTURA DE DADOS
 #### ALUNO
-1. NOME;
+1. NOME DO ALUNO;
 2. ENDEREÇO;
 3. TELEFONE;
-4. CARTEIRA DE IDENTIDADE;
-5. CPF.
-6. ALUNO ID
+4. CPF.
 
 ### REGRAS DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar campo obrigatório (NOME, CPF)
