@@ -19,16 +19,18 @@ Cadastrar responsável acadêmico no sistema
 
 ### FLUXO ALTERNATIVO
 #### Alternativa ao passo 7
-1. Usuário não preenche nome da turma;
-2. Sistema valida RN1.
+1. Usuário não preenche nome do responsável;
+2. Sistema valida RN1 e RN2.
+3. Sistema exibe mensagem "Nome do responsável não está preenchido".
 
 ### ESTRUTURA DE DADOS
 
 #### RESPONSÁVEL ACADÊMICO
 
-1. ALUNO ID;
+1. CPF DO ALUNO;
 2. NOME DO RESPONSÁVEL;
-3. TELEFONE;
+3. TELEFONE.
 
 ### REGRAS DE NEGÓCIO
-1. 
+1. RN1 - Validar campo obrigatório (CPF DO ALUNO, NOME DO RESPONSÁVEL);
+2. RN2 - Verificar o CPF DO ALUNO.
