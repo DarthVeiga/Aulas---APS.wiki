@@ -28,4 +28,4 @@ Cadastrar do aluno no sistema
 4. CPF.
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar campo obrigatório (NOME, CPF)
+1. RN1 - Validar campo obrigatório (NOME, CPF).
