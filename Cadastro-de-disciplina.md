@@ -15,14 +15,14 @@ Cadastrar disciplina no sistema
 4. Sistema abre a tela de cadastro (conforme protótipo anexo);
 5. Usuário preenche as informações;
 6. Usuário clica no botão "Salvar";
-7. Sistema validar as regras de negócio (RN1, RN2);
+7. Sistema validar as regras de negócio (RN1);
 8. Sistema exibe mensagem "Informação salva com sucesso".
 
 ### FLUXO ALTERNATIVO
 #### Alternativa ao passo 7
-1. Usuário não preenche nome da turma;
+1. Usuário não preenche nome da disciplina;
 2. Sistema valida RN1;
-3. Sistema exibe mensagem "Nome da disciplina deve ter 5 caracteres".
+3. Sistema exibe mensagem "Nome da disciplina não está preenchido".
 
 ### ESTRUTURA DE DADOS
 
@@ -33,4 +33,4 @@ Cadastrar disciplina no sistema
 3. SALA;
 
 ### REGRAS DE NEGÓCIO
-1. 
+1. RN1 - Validar campo obrigatório (NOME DO ALUNO, NOME DO PROFESSOR E SALA).
