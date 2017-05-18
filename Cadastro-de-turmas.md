@@ -5,7 +5,7 @@ Cadastrar as turmas no sistema
 1. Secretária 
 
 ### PRÉ-CONDIÇÕES
-1. Ter executado o CDU [Cadastro disciplina](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-disciplina) 
+1. Ter executado o CDU [Cadastro curso](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-curso) 
 2. Ter executado o CDU [Cadastro aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos)
 
 ### FLUXO PRINCIPAL
@@ -15,14 +15,14 @@ Cadastrar as turmas no sistema
 4. Sistema abre a tela de cadastro (conforme protótipo anexo);
 5. Usuário preenche as informações;
 6. Usuário clica no botão "Salvar";
-7. Sistema validar as regras de negócio (RN1, RN2);
+7. Sistema validar as regras de negócio (RN1);
 8. Sistema exibe mensagem "Informação salva com sucesso".
 
 ### FLUXO ALTERNATIVO
 #### Alternativa ao passo 7
 1. Usuário não preenche nome da turma;
 2. Sistema valida RN1;
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres".
+3. Sistema exibe mensagem "Nome da turma deve ser preenchido".
 
 ### ESTRUTURA DE DADOS
 
@@ -35,5 +35,4 @@ Cadastrar as turmas no sistema
 5. CURSO.
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho mínimo, não permitir duplicado);
-2. RN2 -
+1. RN1 - Validar campo obrigatório (NOME DO ALUNO, SALA E CURSO).
