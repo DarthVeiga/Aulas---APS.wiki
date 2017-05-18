@@ -5,7 +5,7 @@ Cadastrar disciplina no sistema
 1. Secretária 
 
 ### PRÉ-CONDIÇÕES
-1. Ter executado o CDU [Cadastro aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-alunos) 
+1. Ter executado o CDU [Cadastro curso](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-curso) 
 2. Ter executado o CDU [Cadastro professor](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-professores)
 
 ### FLUXO PRINCIPAL 
