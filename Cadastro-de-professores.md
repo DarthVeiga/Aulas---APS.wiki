@@ -17,7 +17,7 @@ Cadastrar do professor no sistema
 ### FLUXO ALTERNATIVOS
 #### Alternativa ao passo 7
 1. Usuário não preenche nome do professor e CPF;
-2. Sistema valida RN1.
+2. Sistema valida RN1 e RN2.
 3. Sistema exibe mensagem "Nome do professor não está preenchidos"
 
 ### ESTRUTURA DE DADOS
