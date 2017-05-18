@@ -11,21 +11,20 @@ Cadastrar do professor no sistema
 4. Sistema abre a tela de cadastro (conforme protótipo anexo);
 5. Usuário preenche as informações;
 6. Usuário clica no botão "Salvar";
-7. Sistema validar as regras de negócio (RN1, RN2);
+7. Sistema validar as regras de negócio (RN1);
 8. Sistema exibe mensagem "Informação salva com sucesso".
 
 ### FLUXO ALTERNATIVOS
 #### Alternativa ao passo 7
 1. Usuário não preenche nome do professor;
 2. Sistema valida RN1.
+3. Sistema exibe mensagem "Nome do professor não está preenchidos"
 
 ### ESTRUTURA DE DADOS
 #### PROFESSOR
-1. NOME;
-2. PROFESSOR ID;
-3. TELEFONE 
+1. NOME DO PROFESSOR;
+2. DISCIPLINA;
+3. TELEFONE.
 
 ### REGRAS DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. Validar campo obrigatório (NOME DO PROFESSOR).
