@@ -27,7 +27,7 @@ Cadastrar os cursos no sistema
 
 #### TURMA
 
-1. NOME DO ALUNO;
+1. NOME DO CURSO;
 2. DISCIPLINA.
 
 ### REGRAS DE NEGÓCIO
