@@ -28,7 +28,7 @@ Cadastrar disciplina no sistema
 
 #### DISCIPLINA
 
-1. NOME DO ALUNO;
+1. NOME DA DISCIPLINA;
 2. NOME DO PROFESSOR;
 3. SALA;
 
