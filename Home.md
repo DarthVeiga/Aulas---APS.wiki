@@ -9,6 +9,8 @@
 * [Cadastro de turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-turmas)
 * [Cadastro de curso](https://github.com/DarthVeiga/Aulas---APS/wiki/Cadastro-de-curso)
 
+### Acadêmico
+* [Enturmar turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Enturmar-turma)
 
 
 
