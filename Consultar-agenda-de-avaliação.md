@@ -2,7 +2,7 @@
 Realizar a consulta de avaliações
 
 ### ATORES
-1. Alunos
+1. Aluno
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o "Consultar agenda de avaliação";
