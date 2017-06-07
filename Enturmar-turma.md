@@ -38,17 +38,3 @@ Realizar a enturmação do aluno
 1. RN1 - Validar quantidade de alunos na turma;
 2. RN2 - Não enturmar alunos com pendência biblioteca;
 3. RN3 - Não enturmar alunos com pendência financeira.
-
-### PROTÓTIPOS
-
-1. LISTAGEM DE TURMA
-
-![](https://docs.info.ufrn.br/lib/exe/fetch.php?media=suporte:manuais:sigaa:medio:aluno:matricula:3_copia_copia.png)
-
-2. ALUNOS ENTURMADOS
-
-![](http://moodle.gestaodoensino.net/wiki/images/e/e0/Matricula1f.jpg)
-
-3. CONSULTA DE ALUNOS 
-
-![](https://www.sistemasca.com/img/atualizacoes/103-12.jpg)
