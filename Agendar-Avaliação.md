@@ -2,7 +2,7 @@
 Realizar o agendamento da prova.
 
 ### ATORES
-1. Professores
+1. Professor
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o "Agendamento de avaliação";
