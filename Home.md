@@ -11,8 +11,10 @@
 
 ### Acadêmico
 * [Enturmar turma](https://github.com/DarthVeiga/Aulas---APS/wiki/Enturmar-turma)
-
-
+* [Transferir aluno](https://github.com/DarthVeiga/Aulas---APS/wiki/Transferir-aluno)
+* [Consultar notas](https://github.com/DarthVeiga/Aulas---APS/wiki/Consultar-notas)
+* [Agendar avaliação](https://github.com/DarthVeiga/Aulas---APS/wiki/Agendar-Avaliação)
+* [Consultar agenda de avaliação](https://github.com/DarthVeiga/Aulas---APS/wiki/Consultar-agenda-de-avaliação)
 
 
 
